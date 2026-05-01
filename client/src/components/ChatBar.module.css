@@ -1,0 +1,25 @@
+.chat__sidebar h2 {
+    margin: 0;
+    font-size: 24px;
+    text-align: center;
+  }
+  
+  .chat__header {
+    margin-top: 20px;
+    font-size: 18px;
+    text-align: center;
+  }
+  
+  .chat__users {
+    margin-top: 10px;
+    max-height: 200px;
+    overflow-y: auto;
+  }
+  
+  .chat__users p {
+    margin: 5px 0;
+    padding: 10px;
+    background-color: #0056b3;
+    border-radius: 5px;
+    text-align: center;
+  }
